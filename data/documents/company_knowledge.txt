@@ -1,0 +1,18 @@
+# 公司内部知识库
+
+## 公司简介
+我们公司成立于2020年，专注于人工智能技术研发。
+
+## 产品信息
+1. AI助手：智能客服系统，支持多轮对话
+2. 数据分析平台：企业级大数据分析解决方案
+3. 自动化工具：RPA流程自动化机器人
+
+## 技术栈
+- 后端：Python、FastAPI、PostgreSQL
+- 前端：React、TypeScript
+- AI：OpenAI GPT、LangChain、ChromaDB
+
+## 联系方式
+- 邮箱：support@example.com
+- 电话：400-123-4567
